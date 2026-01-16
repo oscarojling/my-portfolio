@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oscar - Frontend Developer</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="./scripts/hamburger.js" defer></script>
+    <script src="./scripts/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <a href="#" class="logo">Oscar Öjling</a>
+        <button class="hamburger-menu" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="about" id="about" data-aos="fade-up">
+        <div class="about-container">
+          <div class="image-container" data-aos="zoom-in" data-aos-delay="200">
+            <img
+              src="./images/portfolio-picture.jpg"
+              alt="Oscar"
+              class="profile-img"
+            />
+          </div>
+          <div class="info-box" data-aos="fade-left" data-aos-delay="300">
+            <div class="text">
+              <h1>Oscar Öjling</h1>
+              <p class="job-title">
+                Frontend Developer student at Future Games
+              </p>
+              <p class="about-description">
+                Hello! I'm Oscar, a frontend developer student at Future Games
+                based in Stockholm. I hold a degree in Strategic Communication
+                from Umeå University and have worked at KMH maintaining websites
+                and creating digital content, which sparked my passion for web
+                development. I'm always eager to learn new technologies and grow
+                as a developer!
+              </p>
+            </div>
+            <div class="btn-group">
+              <a href="#contact" class="btn">Contact</a>
+            </div>
+            <div class="socials">
+              <a href="https://github.com/oscarojling" target="_blank">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/oscar-%C3%B6jling-806216257/"
+                target="_blank"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="skills" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+          <div class="skills-grid">
+            <div class="skill-card" data-aos="flip-left" data-aos-delay="100">
+              <span class="skill-name">HTML & CSS</span>
+              <p>
+                Building responsive websites with HTML and CSS. Working with
+                Flexbox and Grid for layouts.
+              </p>
+            </div>
+            <div class="skill-card" data-aos="flip-left" data-aos-delay="200">
+              <span class="skill-name">JavaScript</span>
+              <p>
+                Understanding JavaScript basics like DOM manipulation, event
+                handling, and working with APIs.
+              </p>
+            </div>
+            <div class="skill-card" data-aos="flip-left" data-aos-delay="300">
+              <span class="skill-name">Git & GitHub</span>
+              <p>
+                Version control and collaboration using Git. Managing projects
+                and code on GitHub.
+              </p>
+            </div>
+            <div class="skill-card" data-aos="flip-left" data-aos-delay="400">
+              <span class="skill-name">Responsive Design</span>
+              <p>
+                Creating websites that work on all devices. Using media queries
+                for mobile-friendly layouts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="projects" id="projects">
+        <h2 class="section-title" data-aos="fade-down">Recent Projects</h2>
+        <div class="projects-grid"></div>
+      </section>
+      <section class="contact" id="contact" data-aos="fade-up">
+        <div class="contact-container">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="contact-description">
+            Want to work together or have a question? Send me an email!
+          </p>
+          <a href="mailto:oscarojling@gmail.com" class="btn submit-btn"
+            >Send me an email</a
+          >
+          <div class="socials">
+            <a href="https://github.com/oscarojling" target="_blank">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/oscar-%C3%B6jling-806216257/"
+              target="_blank"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer-name">Oscar Öjling</a>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </footer>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>

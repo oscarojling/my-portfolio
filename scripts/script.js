@@ -43,7 +43,7 @@ async function loadProjects() {
         projects.push(
           new Project(
             "Penalty Game",
-            "An interactive penalty shootout game built with JavaScript where you take turns as both the shooter and goalkeeper. Test your reflexes and strategy in this turn-based football game.",
+            "An interactive penalty shootout game built with JavaScript where you take turns as both the penalty shooter and goalkeeper. Test your reflexes and strategy in this turn-based football game.",
             "./images/penalty-game.png",
             repo.homepage,
             repo.html_url
